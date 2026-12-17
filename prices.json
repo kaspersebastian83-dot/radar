@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-17T07:38:42+00:00",
+  "updated": "2026-12-17T14:24:27+00:00",
   "quotes": {
     "4GLD.DE": {
-      "price": 108.88,
-      "prevClose": 110.54,
+      "price": 110.18,
+      "prevClose": 108.88,
       "currency": "EUR",
       "yearHigh": 149.11,
       "yearLow": 100.8,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "6367.T": {
       "price": 23185.0,
@@ -85,13 +85,13 @@
       "time": "2026-12-17T07:38:42+00:00"
     },
     "AI.PA": {
-      "price": 181.64,
-      "prevClose": 184.58,
+      "price": 180.36,
+      "prevClose": 181.64,
       "currency": "EUR",
       "yearHigh": 196.2,
       "yearLow": 140.7818,
       "divTTM": 3.3636,
-      "yieldTTM": 1.85,
+      "yieldTTM": 1.86,
       "divCal": [
         [
           "2026-05-18",
@@ -104,16 +104,16 @@
       "yieldLow5y": 1.53,
       "yieldHigh5y": 2.24,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "ALV.DE": {
-      "price": 450.1,
-      "prevClose": 450.2,
+      "price": 453.5,
+      "prevClose": 450.1,
       "currency": "EUR",
       "yearHigh": 479.1,
       "yearLow": 338.8,
       "divTTM": 17.1,
-      "yieldTTM": 3.8,
+      "yieldTTM": 3.77,
       "divCal": [
         [
           "2026-05-08",
@@ -125,7 +125,7 @@
       "yieldLow5y": 3.67,
       "yieldHigh5y": 6.67,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "AMZN": {
       "price": 250.29,
@@ -170,13 +170,13 @@
       "time": "2026-12-17T00:57:25+00:00"
     },
     "ASML.AS": {
-      "price": 1226.0,
-      "prevClose": 1197.4,
+      "price": 1288.2,
+      "prevClose": 1226.0,
       "currency": "EUR",
       "yearHigh": 1741.0,
       "yearLow": 866.4,
       "divTTM": 8.06,
-      "yieldTTM": 0.66,
+      "yieldTTM": 0.63,
       "divCal": [
         [
           "2026-02-09",
@@ -200,7 +200,7 @@
       "yieldLow5y": 0.46,
       "yieldHigh5y": 1.64,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "AXP": {
       "price": 289.07,
@@ -273,12 +273,12 @@
       "time": "2026-12-17T00:57:25+00:00"
     },
     "BTC-EUR": {
-      "price": 42299.4414,
+      "price": 42293.8594,
       "prevClose": 41220.6914,
       "currency": "EUR",
       "yearHigh": 84056.0938,
       "yearLow": 37739.1445,
-      "time": "2026-12-17T07:38:42+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "CVX": {
       "price": 192.81,
@@ -318,13 +318,13 @@
       "time": "2026-12-17T00:57:25+00:00"
     },
     "DG.PA": {
-      "price": 116.6,
-      "prevClose": 118.0,
+      "price": 116.2,
+      "prevClose": 116.6,
       "currency": "EUR",
       "yearHigh": 143.15,
       "yearLow": 104.25,
       "divTTM": 5.05,
-      "yieldTTM": 4.33,
+      "yieldTTM": 4.35,
       "divCal": [
         [
           "2026-04-21",
@@ -340,16 +340,16 @@
       "yieldLow5y": 2.76,
       "yieldHigh5y": 4.73,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "ENEL.MI": {
-      "price": 9.917,
-      "prevClose": 9.94,
+      "price": 9.963,
+      "prevClose": 9.917,
       "currency": "EUR",
       "yearHigh": 10.31,
       "yearLow": 8.584,
       "divTTM": 0.49,
-      "yieldTTM": 4.94,
+      "yieldTTM": 4.92,
       "divCal": [
         [
           "2026-01-19",
@@ -365,16 +365,16 @@
       "yieldLow5y": 4.76,
       "yieldHigh5y": 9.0,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "ENI.MI": {
-      "price": 22.45,
-      "prevClose": 22.66,
+      "price": 23.03,
+      "prevClose": 22.45,
       "currency": "EUR",
       "yearHigh": 27.76,
       "yearLow": 15.624,
       "divTTM": 1.27,
-      "yieldTTM": 5.66,
+      "yieldTTM": 5.51,
       "divCal": [
         [
           "2025-11-24",
@@ -416,16 +416,16 @@
       "yieldLow5y": 3.91,
       "yieldHigh5y": 9.9,
       "yieldYears": 5.0,
-      "time": "2026-12-17T00:57:25+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "EOAN.DE": {
-      "price": 18.8,
+      "price": 18.54,
       "prevClose": 18.8,
       "currency": "EUR",
       "yearHigh": 20.39,
       "yearLow": 15.605,
       "divTTM": 0.57,
-      "yieldTTM": 3.03,
+      "yieldTTM": 3.07,
       "divCal": [
         [
           "2026-04-24",
@@ -437,11 +437,11 @@
       "yieldLow5y": 2.79,
       "yieldHigh5y": 6.21,
       "yieldYears": 5.0,
-      "time": "2026-12-17T00:57:25+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "EUN5.DE": {
-      "price": 117.97,
-      "prevClose": 117.925,
+      "price": 117.735,
+      "prevClose": 117.97,
       "currency": "EUR",
       "yearHigh": 121.645,
       "yearLow": 115.07,
@@ -462,24 +462,24 @@
       "yieldLow5y": 0.68,
       "yieldHigh5y": 3.46,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "EUNL.DE": {
-      "price": 124.045,
-      "prevClose": 124.33,
+      "price": 126.355,
+      "prevClose": 124.045,
       "currency": "EUR",
       "yearHigh": 132.41,
       "yearLow": 107.205,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "EXW1.DE": {
-      "price": 60.15,
-      "prevClose": 60.72,
+      "price": 60.82,
+      "prevClose": 60.15,
       "currency": "EUR",
       "yearHigh": 67.0,
       "yearLow": 54.21,
       "divTTM": 1.5336,
-      "yieldTTM": 2.55,
+      "yieldTTM": 2.52,
       "divCal": [
         [
           "2025-12-15",
@@ -507,7 +507,7 @@
       "yieldLow5y": 2.28,
       "yieldHigh5y": 4.1,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "GOOGL": {
       "price": 266.0,
@@ -542,12 +542,12 @@
       "time": "2026-12-17T07:38:42+00:00"
     },
     "IS3N.DE": {
-      "price": 43.128,
-      "prevClose": 42.876,
+      "price": 44.208,
+      "prevClose": 43.128,
       "currency": "EUR",
       "yearHigh": 51.006,
       "yearLow": 37.067,
-      "time": "2026-12-17T00:57:25+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "JNJ": {
       "price": 253.5,
@@ -827,13 +827,13 @@
       "time": "2026-12-17T00:57:25+00:00"
     },
     "MUV2.DE": {
-      "price": 571.4,
-      "prevClose": 572.2,
+      "price": 569.8,
+      "prevClose": 571.4,
       "currency": "EUR",
       "yearHigh": 602.8,
       "yearLow": 437.4,
       "divTTM": 24.0,
-      "yieldTTM": 4.2,
+      "yieldTTM": 4.21,
       "divCal": [
         [
           "2026-04-30",
@@ -845,16 +845,16 @@
       "yieldLow5y": 2.49,
       "yieldHigh5y": 5.39,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "NESN.SW": {
-      "price": 86.34,
-      "prevClose": 87.69,
+      "price": 84.61,
+      "prevClose": 86.34,
       "currency": "CHF",
       "yearHigh": 89.0,
       "yearLow": 70.29,
       "divTTM": 3.1,
-      "yieldTTM": 3.59,
+      "yieldTTM": 3.66,
       "divCal": [
         [
           "2026-04-20",
@@ -867,11 +867,11 @@
       "yieldLow5y": 2.22,
       "yieldHigh5y": 4.29,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "NG.L": {
-      "price": 1241.0,
-      "prevClose": 1247.5,
+      "price": 1241.5,
+      "prevClose": 1241.0,
       "currency": "GBp",
       "yearHigh": 1428.5,
       "yearLow": 1096.5,
@@ -902,7 +902,7 @@
       "yieldLow5y": 3.4,
       "yieldHigh5y": 6.43,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "O": {
       "price": 57.98,
@@ -1011,13 +1011,13 @@
       "time": "2026-12-17T07:38:42+00:00"
     },
     "RIO.L": {
-      "price": 5789.0,
-      "prevClose": 5849.0,
+      "price": 5955.0,
+      "prevClose": 5789.0,
       "currency": "GBp",
       "yearHigh": 9117.0,
       "yearLow": 5516.0,
       "divTTM": 348.4323,
-      "yieldTTM": 6.02,
+      "yieldTTM": 5.85,
       "divCal": [
         [
           "2026-03-05",
@@ -1034,16 +1034,16 @@
       "yieldLow5y": 3.73,
       "yieldHigh5y": 15.65,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "SAN.PA": {
-      "price": 97.58,
-      "prevClose": 98.72,
+      "price": 96.31,
+      "prevClose": 97.58,
       "currency": "EUR",
       "yearHigh": 102.36,
       "yearLow": 69.75,
       "divTTM": 4.12,
-      "yieldTTM": 4.22,
+      "yieldTTM": 4.28,
       "divCal": [
         [
           "2026-05-05",
@@ -1055,16 +1055,16 @@
       "yieldLow5y": 3.18,
       "yieldHigh5y": 5.64,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "SY1.DE": {
-      "price": 98.36,
-      "prevClose": 99.28,
+      "price": 96.58,
+      "prevClose": 98.36,
       "currency": "EUR",
       "yearHigh": 102.85,
       "yearLow": 66.8,
       "divTTM": 1.25,
-      "yieldTTM": 1.27,
+      "yieldTTM": 1.29,
       "divCal": [
         [
           "2026-05-07",
@@ -1077,16 +1077,16 @@
       "yieldLow5y": 0.86,
       "yieldHigh5y": 1.74,
       "yieldYears": 5.0,
-      "time": "2026-12-17T00:57:25+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "VGWD.DE": {
-      "price": 80.33,
-      "prevClose": 80.44,
+      "price": 80.54,
+      "prevClose": 80.33,
       "currency": "EUR",
       "yearHigh": 84.81,
       "yearLow": 68.63,
       "divTTM": 2.0232,
-      "yieldTTM": 2.52,
+      "yieldTTM": 2.51,
       "divCal": [
         [
           "2025-12-18",
@@ -1110,7 +1110,7 @@
       "yieldLow5y": 2.41,
       "yieldHigh5y": 4.05,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "VICI": {
       "price": 23.28,
@@ -1156,13 +1156,13 @@
       "time": "2026-12-17T07:38:42+00:00"
     },
     "WKL.AS": {
-      "price": 94.44,
-      "prevClose": 95.18,
+      "price": 93.66,
+      "prevClose": 94.44,
       "currency": "EUR",
       "yearHigh": 96.78,
       "yearLow": 54.64,
       "divTTM": 2.6,
-      "yieldTTM": 2.75,
+      "yieldTTM": 2.78,
       "divCal": [
         [
           "2026-05-25",
@@ -1179,15 +1179,15 @@
       "yieldLow5y": 1.25,
       "yieldHigh5y": 4.41,
       "yieldYears": 5.0,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "XAD6.DE": {
-      "price": 361.7,
-      "prevClose": 372.34,
+      "price": 378.96,
+      "prevClose": 361.7,
       "currency": "EUR",
       "yearHigh": 951.2,
       "yearLow": 325.7,
-      "time": "2026-12-16T17:59:06+00:00"
+      "time": "2026-12-17T14:24:27+00:00"
     },
     "ZTS": {
       "price": 76.37,
@@ -1226,10 +1226,10 @@
   },
   "errors": {},
   "fx": {
-    "CHF": 0.93259,
-    "GBP": 0.83628,
-    "JPY": 173.057007,
-    "USD": 1.068034
+    "CHF": 0.93116,
+    "GBP": 0.83963,
+    "JPY": 172.565994,
+    "USD": 1.069633
   },
   "fxAt": {
     "CHF": {
