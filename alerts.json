@@ -1,5 +1,5 @@
 {
- "digest": "2026-12-18",
+ "digest": "2026-12-21",
  "symbols": {
   "4GLD.DE": {
    "dip": 1,
@@ -73,7 +73,7 @@
    "since": null
   },
   "DG.PA": {
-   "dip": 0,
+   "dip": 1,
    "l1": 103.0,
    "l2": null,
    "level": 0,
