@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:49:03+00:00",
+  "updated": "2026-12-25T20:35:23+00:00",
   "quotes": {
     "4GLD.DE": {
       "price": 108.11,
@@ -64,7 +64,7 @@
       "prevClose": 5055.0,
       "currency": "JPY",
       "yearHigh": 6012.0,
-      "yearLow": 3509.0,
+      "yearLow": 3536.0,
       "divTTM": 117.0,
       "yieldTTM": 2.32,
       "divCal": [
@@ -82,7 +82,7 @@
       "yieldLow5y": 1.93,
       "yieldHigh5y": 3.93,
       "yieldYears": 5.0,
-      "time": "2026-12-25T14:49:03+00:00"
+      "time": "2026-12-25T20:35:23+00:00"
     },
     "AI.PA": {
       "price": 186.0,
@@ -240,7 +240,7 @@
       "prevClose": 36.4397,
       "currency": "USD",
       "yearHigh": 37.0,
-      "yearLow": 35.64,
+      "yearLow": 35.6,
       "divTTM": 0.392,
       "yieldTTM": 1.09,
       "divCal": [
@@ -249,15 +249,15 @@
           0.392
         ]
       ],
-      "time": "2026-12-25T01:22:48+00:00"
+      "time": "2026-12-25T20:35:23+00:00"
     },
     "BTC-EUR": {
-      "price": 46223.9805,
+      "price": 46113.6016,
       "prevClose": 45925.9727,
       "currency": "EUR",
       "yearHigh": 84056.0938,
       "yearLow": 37739.1445,
-      "time": "2026-12-25T14:49:03+00:00"
+      "time": "2026-12-25T20:35:23+00:00"
     },
     "CVX": {
       "price": 209.73,
